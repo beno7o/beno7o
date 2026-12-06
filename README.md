@@ -1,9 +1,15 @@
 ### Hi, I'm Benedek 👋
 
-- 🌊 I'm a deep learning engineer interested in applying **AI to marine ecology**, especially **underwater bioacoustics**. Some of my previous work:
-- 🐋 **[Marine mammal sound classification](https://github.com/SEANIMALMOVE/Bens-Internship-2025)**: mel-spectrogram CNNs on the Watkins Marine Mammals dataset (44 species, 15k recordings). Transfer learning with EfficientNet-B0 reaches **94.7 % test accuracy and 0.91 macro-F1**, up from 72.4 % for a CNN trained from scratch.
-- 🌱 **[Posidonia soundscapes](https://github.com/SEANIMALMOVE/Bens-Internship-2026)**: unsupervised analysis of **392k five-second underwater audio segments**. Audio embeddings + PCA + HDBSCAN isolate 25 sound groups without any manual labels, validated across 8 pipeline configurations.
-- 🏭 **[Industrial sound classification for REPSOL](https://github.com/SEANIMALMOVE/REPSOL)**: 8 sound classes, 4 CNN architectures and an ablation study separating a data-pipeline fix from model improvements. MobileNetV3-Large reaches **86.5 % test accuracy**, up from a 70 % baseline.
-- 🛠️ Python · PyTorch · torchaudio · scikit-learn · HDBSCAN/UMAP · Jupyter
-- 🎓 Currently doing an MSc in Artificial Intelligence at the Budapest University of Technology and Economics.
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/mate-benedek-lovas/) or [email](mailto:lovasmatebenedek@gmail.com)
+Deep learning engineer working on **AI for marine bioacoustics**: models that recognise whales, dolphins and underwater soundscapes, and still work on recordings they have never heard. MSc in Artificial Intelligence at BME, Budapest.
+
+**Selected work**
+
+- 🐋 **[Generalizable cetacean monitoring](https://github.com/beno7o/Deep-Learning-for-Generalizable-Cetacean-Bioacoustic-Monitoring)**: on unseen recordings, frozen Perch 2.0 embeddings beat a fine-tuned EfficientNet (macro-F1 0.54–0.57 vs 0.48)
+- 🐬 **[Marine mammal sound classification](https://github.com/SEANIMALMOVE/Bens-Internship-2025)**: 44 species, 15k recordings, **94.7 % accuracy** with transfer learning (72.4 % from scratch)
+- 🌱 **[Posidonia soundscapes](https://github.com/SEANIMALMOVE/Bens-Internship-2026)**: 392k unlabelled underwater clips grouped into 25 sound types with embeddings + HDBSCAN
+- 🏭 **[Industrial sound classification for REPSOL](https://github.com/SEANIMALMOVE/REPSOL)**: 8 classes, ablation study, **86.5 %** vs 70 % baseline
+- 🌫️ **[Hungary air quality](https://beno7o.github.io/hungary-air-quality/)**: live dashboard with LightGBM + SHAP forecasts, 32 % lower error than persistence
+
+**Stack:** Python · PyTorch · torchaudio · scikit-learn · HDBSCAN/UMAP
+
+📫 [LinkedIn](https://www.linkedin.com/in/mate-benedek-lovas/) · [email](mailto:lovasmatebenedek@gmail.com)
